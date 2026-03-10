@@ -86,7 +86,7 @@ Alongside this, I’m increasingly focused on learning more about the data engin
 - [Date KPIs: Current Day vs Same Day Last Year](https://www.thedataschool.co.uk/christophe-andrew-young/date-kpis-current-day-vs-same-day-last-year/)
 <br>
 
-Check out all of my blogs: [Christopher Young - The Data School Blog](https://www.thedataschool.co.uk/blog/christophe-andrew-young/)
+To see them all: [Christopher Young - The Data School Blog](https://www.thedataschool.co.uk/blog/christophe-andrew-young/)
 <br>
 
 <p align="center">
