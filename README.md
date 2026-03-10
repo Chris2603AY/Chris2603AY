@@ -74,22 +74,12 @@ Alongside this, I’m increasingly focused on learning more about the data engin
 <a href="https://public.tableau.com/app/profile/christopher.young1253/viz/HRPromotionEligibilityDashboard/Main">
   <img src="https://public.tableau.com/static/images/HR/HRPromotionEligibilityDashboard/Main/4_3.png" width="32%">
 </a>
-
-<br>
-
-<a href="https://public.tableau.com/app/profile/roshaan.khan/viz/MoM2024Wk52/Dashboard">
-  <img src="https://public.tableau.com/static/images/Mo/MoM2024Wk52/Dashboard/4_3.png" width="32%">
-</a>
-
-<a href="https://public.tableau.com/app/profile/roshaan.khan/viz/WOW2022Week22MLBHallofFamersRanks/Dashboard1">
-  <img src="https://public.tableau.com/static/images/WO/WOW2022Week22MLBHallofFamersRanks/Dashboard1/4_3.png" width="32%">
-</a>
 </div>
 <br>
 
 ## 📖 Check out some of my blogs!
 
-<img align="right" src="https://i.giphy.com/media/LmNwrBhejkK9EFP504/200w.webp" alt="Programmation" width="30%" />
+<img align="right" src="https://i.giphy.com/media/BuildABear-teddy-bear-build-a-typing-1xVaj5TUjUpRIrlvaA/200w.webp" alt="Programmation" width="30%" />
 
 - [Tableau Data Analyst Certification: Overview and Tips](https://www.thedataschool.co.uk/christophe-andrew-young/tableau-data-analyst-certification-overview-and-tips/)
 - [Alteryx: Linear Regressions](https://www.thedataschool.co.uk/christophe-andrew-young/alteryx-linear-regressions-2/)
