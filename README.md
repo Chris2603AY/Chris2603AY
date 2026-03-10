@@ -79,8 +79,6 @@ Alongside this, I’m increasingly focused on learning more about the data engin
 
 ## 📖 Check out some of my blogs!
 
-<img align="right" src="https://i.giphy.com/media/BuildABear-teddy-bear-build-a-typing-1xVaj5TUjUpRIrlvaA/200w.webp" alt="Programmation" width="30%" />
-
 - [Tableau Data Analyst Certification: Overview and Tips](https://www.thedataschool.co.uk/christophe-andrew-young/tableau-data-analyst-certification-overview-and-tips/)
 - [Alteryx: Linear Regressions](https://www.thedataschool.co.uk/christophe-andrew-young/alteryx-linear-regressions-2/)
 - [Tableau Next: What it is, building visualisations and some quirks](https://www.thedataschool.co.uk/christophe-andrew-young/tableau-next/)
