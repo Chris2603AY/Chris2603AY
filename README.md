@@ -1,14 +1,14 @@
-# Hi there, I'm Chris <img alt="handwavegif" src="https://user-images.githubusercontent.com/39513876/112366216-8cfe7400-8cfe-11eb-8116-7d3dbae20e97.gif" width='40' align="left"/> 
+# Hey there, I'm Chris! <img alt="handwavegif" src="https://user-images.githubusercontent.com/39513876/112366216-8cfe7400-8cfe-11eb-8116-7d3dbae20e97.gif" width='40' align="left"/> 
 
 👩🏻‍💻 Data Analyst and Consultant <br/>
 😺 Working at [The Information Lab](https://www.theinformationlab.co.uk/) <br/>
 🧑‍🎓 Studied Economics at the University of Sussex, UK <br/>
 🌱 Learning more about SQL and Python <br/>
-
+🏃 Avid (but often injured) runner
 
 ## 🚀 My Work in Data 
 
-I began my career in data at The Information Lab as a Data Analytics Consultant in August 2025, completing 4-month training covering data fundamentals, Tableau, Power BI, Alteryx, SQL, and consulting skills. I have since been on placement where:
+I began my career in data at The Information Lab as a Data Analytics Consultant in August 2025, completing 4-month training program covering data fundamentals, Tableau, Power BI, Alteryx, SQL, and consulting skills. I have since been on placement where:
 <br/>
 
 <details>
@@ -17,6 +17,7 @@ I began my career in data at The Information Lab as a Data Analytics Consultant 
   
 -   Dev testing of Alteryx workflows and server performance
 -   Utilising Adobe, Salesforce and Alphix data to create dashboards for analysing marketing performance
+-   Managing 35+ dashboards and daily running of 25 Alteryx workflows
 
 </details>
 
@@ -48,7 +49,7 @@ Alongside this, I’m increasingly focused on learning more about the data engin
 </div>
 <br/> 
 
-## 📂 Some of my recent projects
+## 📂 My recent projects
 
 | Project | Description | Skills / Softwares Used |
 |---------|-------------|-------------------------|
